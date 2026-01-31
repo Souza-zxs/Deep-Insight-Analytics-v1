@@ -404,3 +404,5 @@ MIT
 ---
 
 **Deep Insight** - Análise Inteligente de Produtos TikTok Shop
+#   D e e p - I n s i g h t - A n a l y t i c s - v 1  
+ 
