@@ -1,6 +1,6 @@
 # Deep Insight - Plataforma de Análise de Produtos TikTok Shop
 
-**Deep Insight** é uma plataforma backend profissional para análise inteligente de produtos do TikTok Shop, funcionando como uma ponte entre estoque e venda. Utiliza dados capturados do Kalodata para gerar análises avançadas similares ao Kalodata, com algoritmos de tendência, oportunidade e risco.
+**Deep Insight** é uma plataforma backend profissional para análise inteligente de produtos do TikTok Shop, funcionando como uma ponte entre estoque e venda. Utiliza dados capturados do Tiktokshop para gerar análises avançadas similares ao Kalodata, com algoritmos de tendência, oportunidade e risco.
 
 ## 📋 Visão Geral
 
